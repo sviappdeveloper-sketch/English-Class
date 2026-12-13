@@ -1,0 +1,383 @@
+## adjectives|Sıfatlar ve Zıtlar|↔️|1
+big|büyük|🐘
+small|küçük|🐭
+little|küçük|🐜
+tall|uzun boylu|🦒
+short|kısa|📏
+long|uzun|🐍
+fat|şişman|🐷
+thin|zayıf|🦴
+old|yaşlı|👴
+young|genç|👶
+new|yeni|✨
+old~thing|eski|🏚️
+fast|hızlı|🐆
+slow|yavaş|🐢
+heavy|ağır|🏋️
+light~weight|hafif|🪶
+strong|güçlü|💪
+weak|zayıf|🥀
+clean|temiz|🧼
+dirty|kirli|💩
+full|dolu|🍽️
+empty|boş|🫙||an
+open|açık|📖||an
+closed|kapalı|📕
+wet|ıslak|💦
+dry|kuru|🏜️
+loud|gürültülü|📢
+quiet|sessiz|🤫
+easy|kolay|👌||an
+difficult|zor|🧗
+good|iyi|👍
+bad|kötü|👎
+beautiful|güzel|🌸
+pretty|şirin|🌼
+ugly|çirkin|👹||an
+nice|hoş|😊
+rich|zengin|💰
+poor|fakir|🪙
+high|yüksek|🏔️
+low|alçak|⬇️
+hard|sert|🪨
+soft|yumuşak|🧸
+sweet~taste|tatlı|🍭
+sour|ekşi|🍋
+salty|tuzlu|🧂
+bitter|acı|☕||2
+spicy|acı|🌶️
+delicious|lezzetli|😋
+yummy|nefis|😋
+early|erken|🌅||an
+late|geç|🌙
+right|doğru|✅
+wrong|yanlış|❌
+true|doğru|✔️
+false|yanlış|✖️
+same|aynı|🟰
+different|farklı|🔀
+first|ilk|🥇
+last|son|🏁
+near|yakın|📍
+far|uzak|🗺️
+busy|meşgul|🏃
+free|boş|🕊️
+safe|güvenli|🛡️
+dangerous|tehlikeli|⚠️
+clever|zeki|🧠
+smart|akıllı|🤓
+lazy|tembel|🦥
+famous|ünlü|⭐
+favourite|en sevilen|💖
+special|özel|🌟
+wild~adj|vahşi|🐺
+tidy|düzenli|🧹
+messy|dağınık|🌪️
+round|yuvarlak|⚪
+square~shape|kare|⬛
+sharp|keskin|🔪
+wide|geniş|↔️||2
+narrow|dar|🚪||2
+deep|derin|🌊||2
+shallow|sığ|🏊||2
+curly|kıvırcık|🌀
+straight|düz|📏
+blond|sarışın|👱
+dark~hair|koyu renk|🌑
+cute|sevimli|🐹
+scary|korkunç|👻
+magic|sihirli|🪄
+real|gerçek|✅
+alive|canlı|🌱||an,2
+asleep|uykuda|😴||an
+awake|uyanık|👀||an
+## shapes|Şekiller|🔷|1
+circle|daire|⭕
+square|kare|🟥
+triangle|üçgen|🔺
+rectangle|dikdörtgen|▭
+star~shape|yıldız|⭐
+heart~shape|kalp|❤️
+diamond|baklava dilimi|🔷
+oval|oval|🥚||an
+cube|küp|🧊
+line|çizgi|➖
+dot|nokta|⚫
+cross|çarpı|❌
+arrow|ok|➡️||an
+## time|Zaman|⏰|1
+day|gün|📅
+night|gece|🌙
+morning|sabah|🌅
+afternoon|öğleden sonra|🌇||an
+evening|akşam|🌆||an
+week|hafta|🗓️
+weekend|hafta sonu|🎉
+month|ay|📅
+year|yıl|🎆
+today|bugün|📍||p
+tomorrow|yarın|➡️||p
+yesterday|dün|⬅️||p
+now|şimdi|⏱️||p
+hour|saat|⏰||an
+minute|dakika|⏱️
+second|saniye|⏱️
+time|zaman|⌛||u
+birthday|doğum günü|🎂
+holiday|tatil|🏖️
+season|mevsim|🍂
+spring|ilkbahar|🌷||p
+summer|yaz|☀️||p
+autumn|sonbahar|🍂||p
+winter|kış|⛄||p
+Monday|Pazartesi|1️⃣||p
+Tuesday|Salı|2️⃣||p
+Wednesday|Çarşamba|3️⃣||p
+Thursday|Perşembe|4️⃣||p
+Friday|Cuma|5️⃣||p
+Saturday|Cumartesi|6️⃣||p
+Sunday|Pazar|7️⃣||p
+January|Ocak|❄️||p
+February|Şubat|💝||p
+March|Mart|🌱||p
+April|Nisan|🌧️||p
+May|Mayıs|🌷||p
+June|Haziran|☀️||p
+July|Temmuz|🏖️||p
+August|Ağustos|🍉||p
+September|Eylül|🍂||p
+October|Ekim|🎃||p
+November|Kasım|🍁||p
+December|Aralık|🎄||p
+calendar|takvim|📅
+## tools|Aletler ve Nesneler|🔨|1
+hammer|çekiç|🔨
+saw|testere|🪚
+screwdriver|tornavida|🪛
+spanner|İngiliz anahtarı|🔧||2
+ladder|merdiven|🪜
+rope|ip|🪢
+bucket|kova|🪣
+spade|kürek|🪏
+torch|el feneri|🔦|torches
+battery|pil|🔋|batteries
+magnet|mıknatıs|🧲
+needle|iğne|🪡
+thread|iplik|🧵||u
+lock|kilit|🔒
+chain|zincir|⛓️
+wallet|cüzdan|👛
+money|para|💵||u
+coin|madeni para|🪙
+gift|hediye|🎁
+present|hediye|🎁
+card|kart|💳
+letter~mail|mektup|✉️
+envelope|zarf|✉️||an
+stamp|pul|📮
+newspaper|gazete|📰
+magazine|dergi|📰
+camera|fotoğraf makinesi|📷
+photo|fotoğraf|🖼️
+flag|bayrak|🚩
+tent|çadır|⛺
+mask|maske|🎭
+crown~object|taç|👑
+treasure|hazine|💎||u
+## bathroom|Banyo ve Temizlik|🛁|1
+soap|sabun|🧼||u
+toothbrush|diş fırçası|🪥|toothbrushes
+toothpaste|diş macunu|🪥||u
+shampoo|şampuan|🧴||u
+comb|tarak|🪮
+hairbrush|saç fırçası|🪮|hairbrushes
+sponge|sünger|🧽
+toilet paper|tuvalet kağıdı|🧻||u
+tissue|mendil|🤧
+broom|süpürge|🧹
+mop|paspas|🧹||2
+vacuum cleaner|elektrikli süpürge|🧹||2
+tap|musluk|🚰
+## health|Sağlık|🩺|1
+medicine|ilaç|💊||u
+plaster|yara bandı|🩹
+headache|baş ağrısı|🤕
+toothache|diş ağrısı|🦷||2
+stomach ache|karın ağrısı|🤢||2
+cold~illness|soğuk algınlığı|🤧
+cough|öksürük|😷
+fever|ateş|🤒
+thermometer|termometre|🌡️||2
+injection|iğne|💉||an,2
+wheelchair|tekerlekli sandalye|🦽||2
+crutches|koltuk değneği|🩼||pl,2
+## celebrations|Kutlamalar|🎉|1
+party|parti|🎉|parties
+cake~party|doğum günü pastası|🎂
+candles|mumlar|🕯️||pl
+present~gift|hediye paketi|🎁
+card~party|tebrik kartı|💌
+fireworks|havai fişek|🎆||pl
+festival|festival|🎪
+wedding|düğün|💒
+picnic|piknik|🧺
+holiday~bayram|bayram|🎊
+Christmas|Noel|🎄||p
+New Year|Yeni Yıl|🎆||p
+Halloween|Cadılar Bayramı|🎃||p
+costume|kostüm|🦹
+## countries|Ülkeler ve Diller|🌍|2
+Turkey|Türkiye|🇹🇷||p
+England|İngiltere|🏴󠁧󠁢󠁥󠁮󠁧󠁿||p
+the UK|Birleşik Krallık|🇬🇧||p
+the USA|Amerika|🇺🇸||p
+Germany|Almanya|🇩🇪||p
+France|Fransa|🇫🇷||p
+Italy|İtalya|🇮🇹||p
+Spain|İspanya|🇪🇸||p
+Japan|Japonya|🇯🇵||p
+China|Çin|🇨🇳||p
+Russia|Rusya|🇷🇺||p
+Brazil|Brezilya|🇧🇷||p
+Canada|Kanada|🇨🇦||p
+Australia|Avustralya|🇦🇺||p
+Egypt|Mısır|🇪🇬||p
+India|Hindistan|🇮🇳||p
+Mexico|Meksika|🇲🇽||p
+Greece|Yunanistan|🇬🇷||p
+Korea|Kore|🇰🇷||p
+Azerbaijan|Azerbaycan|🇦🇿||p
+Turkish|Türkçe|🇹🇷||p
+German|Almanca|🇩🇪||p
+French|Fransızca|🇫🇷||p
+Spanish|İspanyolca|🇪🇸||p
+Italian|İtalyanca|🇮🇹||p
+Japanese|Japonca|🇯🇵||p
+Chinese|Çince|🇨🇳||p
+Arabic|Arapça|🇸🇦||p
+country|ülke|🗺️|countries
+language|dil|🗣️
+## garden|Bahçe ve Bitkiler|🌻|1
+rose|gül|🌹
+tulip|lale|🌷
+sunflower|ayçiçeği|🌻
+daisy|papatya|🌼|daisies
+cactus|kaktüs|🌵|cacti
+seed|tohum|🌱
+root|kök|🌿||2
+mushroom~wild|mantar|🍄
+pine tree|çam ağacı|🌲
+palm tree|palmiye|🌴
+bush|çalı|🌳|bushes
+watering can|sulama kabı|🚿||2
+apple tree|elma ağacı|🍎
+## technology|Teknoloji|💻|1
+tablet|tablet|📱
+laptop|dizüstü bilgisayar|💻
+keyboard|klavye|⌨️
+mouse~computer|fare|🖱️|mice
+screen|ekran|🖥️
+printer|yazıcı|🖨️
+internet|internet|🌐||u,an
+email|e-posta|📧||an
+message|mesaj|💬
+video|video|📹
+app|uygulama|📱||an
+password|şifre|🔑
+battery~phone|şarj|🔋
+## fantasy|Masal Dünyası|🧚|1
+dragon|ejderha|🐉
+unicorn|tek boynuzlu at|🦄||a
+fairy|peri|🧚|fairies
+witch|cadı|🧙‍♀️|witches
+wizard|büyücü|🧙
+ghost|hayalet|👻
+monster|canavar|👾
+giant|dev|🧌
+mermaid|deniz kızı|🧜‍♀️
+pirate|korsan|🏴‍☠️
+knight|şövalye|🛡️
+superhero|süper kahraman|🦸|superheroes
+magic wand|sihirli değnek|🪄
+genie|cin|🧞||2
+vampire|vampir|🧛||2
+zombie|zombi|🧟||2
+elf|cüce|🧝|elves|2
+## dinosaurs|Dinozorlar|🦖|1
+dinosaur|dinozor|🦕
+T-rex|T-rex|🦖
+fossil|fosil|🦴||2
+## numbers_words|Sayılar|🔢|1
+zero|sıfır|0️⃣
+one|bir|1️⃣
+two|iki|2️⃣
+three|üç|3️⃣
+four|dört|4️⃣
+five|beş|5️⃣
+six|altı|6️⃣
+seven|yedi|7️⃣
+eight|sekiz|8️⃣||an
+nine|dokuz|9️⃣
+ten|on|🔟
+eleven|on bir|🕚||an
+twelve|on iki|🕛
+thirteen|on üç|1️⃣3️⃣
+fourteen|on dört|1️⃣4️⃣
+fifteen|on beş|1️⃣5️⃣
+sixteen|on altı|1️⃣6️⃣
+seventeen|on yedi|1️⃣7️⃣
+eighteen|on sekiz|1️⃣8️⃣||an
+nineteen|on dokuz|1️⃣9️⃣
+twenty|yirmi|2️⃣0️⃣
+thirty|otuz|3️⃣0️⃣
+forty|kırk|4️⃣0️⃣
+fifty|elli|5️⃣0️⃣
+sixty|altmış|6️⃣0️⃣
+seventy|yetmiş|7️⃣0️⃣
+eighty|seksen|8️⃣0️⃣||an
+ninety|doksan|9️⃣0️⃣
+one hundred|yüz|💯
+one thousand|bin|1️⃣0️⃣0️⃣0️⃣||2
+first~ordinal|birinci|🥇
+second~ordinal|ikinci|🥈
+third|üçüncü|🥉
+fourth|dördüncü|4️⃣
+fifth|beşinci|5️⃣
+sixth|altıncı|6️⃣||2
+seventh|yedinci|7️⃣||2
+eighth|sekizinci|8️⃣||an,2
+ninth|dokuzuncu|9️⃣||2
+tenth|onuncu|🔟||2
+## qwords|Soru ve Küçük Kelimeler|❓|1
+what|ne|❓||p
+where|nerede|📍||p
+who|kim|🧑||p
+when|ne zaman|⏰||p
+why|neden|🤔||p
+how|nasıl|🛠️||p
+how many|kaç tane|🔢||p
+how old|kaç yaşında|🎂||p
+which|hangisi|👉||p
+whose|kimin|👤||p,2
+yes|evet|✅||p
+no|hayır|❌||p
+please|lütfen|🙏||p
+thank you|teşekkür ederim|🙏||p
+sorry|özür dilerim|😔||p
+hello|merhaba|👋||p
+goodbye|hoşça kal|👋||p
+and|ve|➕||p
+or|veya|🔀||p
+but|ama|⚖️||p
+very|çok|‼️||p
+too|de/da|➕||p,2
+here|burada|📍||p
+there|orada|👉||p
+this|bu|👇||p
+that|şu|👉||p
+these|bunlar|👇||p
+those|şunlar|👉||p
+always|her zaman|🔁||p,2
+never|asla|🚫||p,2
+sometimes|bazen|🔀||p,2
+often|sık sık|🔁||p,2

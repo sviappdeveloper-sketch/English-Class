@@ -1,0 +1,286 @@
+## transport|Taşıtlar|🚗|1
+car|araba|🚗
+bus|otobüs|🚌|buses
+train|tren|🚆
+plane|uçak|✈️
+aeroplane|uçak|✈️||2
+helicopter|helikopter|🚁
+boat|kayık|🚣
+ship|gemi|🚢
+taxi|taksi|🚕
+lorry|kamyon|🚛|lorries
+truck|kamyon|🚚
+van|minibüs|🚐
+motorbike|motosiklet|🏍️
+tractor|traktör|🚜
+ambulance|ambulans|🚑
+fire engine|itfaiye aracı|🚒
+police car|polis arabası|🚓
+rocket|roket|🚀
+submarine|denizaltı|🫧||2
+tram|tramvay|🚋
+underground|metro|🚇||2
+metro|metro|🚇
+sailing boat|yelkenli|⛵
+canoe|kano|🛶||2
+hot-air balloon|sıcak hava balonu|🎈||2
+cable car|teleferik|🚡||2
+road|yol|🛣️
+street|sokak|🛣️
+bridge|köprü|🌉
+traffic light|trafik ışığı|🚦
+ticket|bilet|🎫
+station|istasyon|🚉
+airport|havalimanı|🛫
+port|liman|⚓||2
+wheel|tekerlek|🛞
+driver|şoför|🧑‍✈️
+pilot|pilot|🧑‍✈️
+passenger|yolcu|🧳||2
+suitcase|bavul|🧳
+## nature|Doğa|🌳|1
+tree|ağaç|🌳
+flower|çiçek|🌸
+grass|çimen|🌱||u
+leaf|yaprak|🍃|leaves
+branch|dal|🌿|branches
+forest|orman|🌲
+mountain|dağ|⛰️
+hill|tepe|⛰️
+river|nehir|🏞️
+lake|göl|🏞️
+sea~water|deniz|🌊
+ocean|okyanus|🌊
+beach|plaj|🏖️|beaches
+sand|kum|🏖️||u
+island|ada|🏝️||a
+desert|çöl|🏜️
+volcano|yanardağ|🌋|volcanoes
+cave|mağara|🕳️
+rock|kaya|🪨
+stone|taş|🪨
+field|tarla|🌾
+waterfall|şelale|🏞️
+sky|gökyüzü|🌌|skies
+cloud|bulut|☁️
+rainbow|gökkuşağı|🌈
+earth|toprak|🟫||u
+mud|çamur|🟫||u
+wood|odun|🪵||u
+jungle|orman|🌴||2
+pond|gölet|🏞️||2
+valley|vadi|🏞️||2
+wave|dalga|🌊
+## weather|Hava Durumu|🌦️|1
+sun|güneş|☀️
+rain|yağmur|🌧️||u
+snow|kar|❄️||u
+wind|rüzgar|🌬️||u
+storm|fırtına|⛈️
+thunder|gök gürültüsü|🌩️||u
+lightning|şimşek|⚡||u
+fog|sis|🌫️||u
+ice|buz|🧊||u
+snowman|kardan adam|☃️|snowmen
+snowflake|kar tanesi|❄️
+weather|hava|🌦️||u
+sunny|güneşli|☀️
+rainy|yağmurlu|🌧️
+cloudy|bulutlu|☁️
+windy|rüzgarlı|🌬️
+snowy|karlı|🌨️
+stormy|fırtınalı|⛈️||2
+foggy|sisli|🌫️||2
+hot|sıcak|🥵
+cold|soğuk|🥶
+warm|ılık|🌤️
+cool|serin|🍃
+temperature|sıcaklık|🌡️||2
+## space|Uzay|🚀|1
+moon|ay|🌙
+star|yıldız|⭐
+planet|gezegen|🪐
+space|uzay|🌌||u
+astronaut|astronot|🧑‍🚀
+alien|uzaylı|👽
+comet|kuyruklu yıldız|☄️||2
+telescope|teleskop|🔭
+satellite|uydu|🛰️||2
+spaceship|uzay gemisi|🚀
+UFO|UFO|🛸
+world|dünya|🌍
+Mars|Mars|🔴||p
+## places|Şehirde Yerler|🏙️|1
+city|şehir|🏙️|cities
+town|kasaba|🏘️
+village|köy|🏡
+park|park|🏞️
+zoo|hayvanat bahçesi|🦁
+shop|dükkan|🏪
+supermarket|süpermarket|🛒
+market|pazar|🧺
+bakery|fırın|🥖|bakeries
+hospital|hastane|🏥
+museum|müze|🏛️
+cinema|sinema|🎬
+theatre|tiyatro|🎭
+restaurant|restoran|🍽️
+cafe|kafe|☕
+bank|banka|🏦
+post office|postane|🏤
+police station|karakol|🚓
+fire station|itfaiye|🚒
+mosque|cami|🕌
+church|kilise|⛪
+castle|kale|🏰
+palace|saray|🏰
+tower|kule|🗼
+hotel|otel|🏨
+farm|çiftlik|🚜
+swimming pool|yüzme havuzu|🏊
+stadium|stadyum|🏟️
+sports centre|spor salonu|🏋️
+toy shop|oyuncakçı|🧸
+bookshop|kitapçı|📚
+chemist|eczane|💊
+pharmacy|eczane|💊|pharmacies
+dentist's|dişçi|🦷||2
+hairdresser's|kuaför|💇||2
+petrol station|benzin istasyonu|⛽||2
+car park|otopark|🅿️
+bus stop|otobüs durağı|🚏
+square|meydan|🏛️||2
+building|bina|🏢
+factory|fabrika|🏭|factories|2
+office|ofis|🏢
+## jobs|Meslekler|👩‍⚕️|1
+doctor|doktor|🧑‍⚕️
+nurse|hemşire|👩‍⚕️
+dentist|diş hekimi|🦷
+vet|veteriner|🐾
+police officer|polis|👮
+firefighter|itfaiyeci|🧑‍🚒
+cook|aşçı|🧑‍🍳
+chef|şef|🧑‍🍳
+baker|fırıncı|🥖
+waiter|garson|🍽️
+shop assistant|satış görevlisi|🛍️||2
+postman|postacı|📮|postmen
+builder|inşaat işçisi|👷
+engineer|mühendis|🧑‍🔧||an
+mechanic|tamirci|🧑‍🔧
+singer|şarkıcı|🎤
+dancer|dansçı|💃
+actor|aktör|🎭
+artist|ressam|🧑‍🎨
+writer|yazar|✍️
+scientist|bilim insanı|🧑‍🔬
+farmer~job|çiftçi|🧑‍🌾
+fisherman|balıkçı|🎣|fishermen
+gardener|bahçıvan|🌻
+judge|hakim|🧑‍⚖️||2
+soldier|asker|🪖
+king|kral|🤴
+queen|kraliçe|👸
+prince|prens|🤴
+princess|prenses|👸|princesses
+clown|palyaço|🤡
+photographer|fotoğrafçı|📷||2
+footballer|futbolcu|⚽
+astronaut~job|astronot|🧑‍🚀
+programmer|yazılımcı|🧑‍💻||2
+journalist|gazeteci|📰||2
+lawyer|avukat|⚖️||2
+architect|mimar|📐||an,2
+hairdresser|kuaför|💇
+taxi driver|taksi şoförü|🚕
+bus driver|otobüs şoförü|🚌
+librarian|kütüphaneci|📚||2
+## sports|Spor ve Hobiler|⚽|1
+football|futbol|⚽||u
+basketball|basketbol|🏀||u
+volleyball|voleybol|🏐||u
+tennis|tenis|🎾||u
+table tennis|masa tenisi|🏓||u
+baseball|beyzbol|⚾||u
+golf|golf|⛳||u
+swimming|yüzme|🏊||u
+running|koşu|🏃||u
+cycling|bisiklet sürme|🚴||u
+skiing|kayak|⛷️||u
+skating|paten|⛸️||u
+dancing|dans|💃||u
+boxing|boks|🥊||u
+karate|karate|🥋||u
+judo|judo|🥋||u,2
+gymnastics|jimnastik|🤸||u,2
+horse riding|ata binme|🏇||u
+fishing|balık tutma|🎣||u
+climbing|tırmanma|🧗||u
+surfing|sörf|🏄||u
+chess|satranç|♟️||u
+painting|resim yapma|🎨||u
+reading|kitap okuma|📖||u
+singing|şarkı söyleme|🎤||u
+cooking|yemek yapma|🍳||u
+camping|kamp|🏕️||u
+hiking|doğa yürüyüşü|🥾||u,2
+yoga|yoga|🧘||u
+bowling|bowling|🎳||u,2
+goal|gol|🥅
+team|takım|👥
+match|maç|🏟️|matches
+race|yarış|🏁
+winner|kazanan|🏆
+medal|madalya|🥇
+cup~trophy|kupa|🏆
+net|file|🥅
+bat~sport|sopa|🏏
+racket|raket|🎾
+## music|Müzik|🎵|1
+music|müzik|🎵||u
+song|şarkı|🎶
+guitar|gitar|🎸
+piano|piyano|🎹
+drum|davul|🥁
+violin|keman|🎻
+trumpet|trompet|🎺
+flute|flüt|🪈
+saxophone|saksafon|🎷||2
+harp|arp|🪕||2
+accordion|akordeon|🪗||2
+microphone|mikrofon|🎤
+headphones|kulaklık|🎧||pl
+band|müzik grubu|🎸
+concert|konser|🎤
+## feelings|Duygular|😊|1
+happy|mutlu|😊
+sad|üzgün|😢
+angry|kızgın|😠
+scared|korkmuş|😨
+tired|yorgun|😴
+hungry|aç|😋
+thirsty|susamış|🥤
+excited|heyecanlı|🤩||an
+bored|sıkılmış|🥱
+surprised|şaşırmış|😲
+worried|endişeli|😟
+calm|sakin|😌
+sleepy|uykulu|😪
+shy|utangaç|😳
+proud|gururlu|😌||2
+nervous|gergin|😬||2
+silly|şapşal|🤪
+ill|hasta|🤒
+sick|hasta|🤢
+fine|iyi|🙂
+great|harika|😃
+lonely|yalnız|😔||2
+brave|cesur|🦸
+kind|nazik|🤗
+friendly|arkadaş canlısı|😊
+funny|komik|😂
+naughty|yaramaz|😜||2
+love|sevgi|❤️||u
+smile|gülümseme|😊
+laugh|kahkaha|😂

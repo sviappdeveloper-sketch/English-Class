@@ -1,0 +1,87 @@
+# Edat deposu.
+# Yer edatları: edat|türkçe ek/sözcük|emoji|seviye
+## place|Yer Edatları|📍
+in|içinde|📥|1
+on|üstünde|⬆️|1
+under|altında|⬇️|1
+behind|arkasında|🔙|1
+in front of|önünde|🔜|1
+next to|yanında|↔️|1
+between|arasında|↕️|2
+above|yukarısında|☝️|2
+near|yakınında|📍|2
+# Sahne nesneleri: ingilizce|türkçe|tamlayan (-nın)|emoji
+## objects
+box|kutu|kutunun|📦
+bed|yatak|yatağın|🛏️
+chair|sandalye|sandalyenin|🪑
+sofa|kanepe|kanepenin|🛋️
+car|araba|arabanın|🚗
+tree|ağaç|ağacın|🌳
+house|ev|evin|🏠
+bag|çanta|çantanın|🎒
+basket|sepet|sepetin|🧺
+door|kapı|kapının|🚪
+# Sahnedeki şeyler: ingilizce|türkçe|emoji
+## things
+cat|kedi|🐱
+dog|köpek|🐶
+ball|top|⚽
+mouse|fare|🐭
+teddy bear|oyuncak ayı|🧸
+bird|kuş|🐦
+book|kitap|📕
+apple|elma|🍎
+rabbit|tavşan|🐰
+duck|ördek|🦆
+frog|kurbağa|🐸
+pencil|kalem|✏️
+# Zaman edatları: edat|ifade|türkçe|seviye
+## time|Zaman Edatları|⏰
+at|seven o'clock|saat yedide|1
+at|three o'clock|saat üçte|1
+at|half past two|iki buçukta|2
+at|night|gece|1
+at|noon|öğlen|1
+at|midnight|gece yarısı|2
+at|the weekend|hafta sonu|2
+at|lunchtime|öğle yemeğinde|2
+at|breakfast|kahvaltıda|2
+on|Monday|pazartesi|1
+on|Tuesday|salı|1
+on|Wednesday|çarşamba|1
+on|Thursday|perşembe|1
+on|Friday|cuma|1
+on|Saturday|cumartesi|1
+on|Sunday|pazar|1
+on|my birthday|doğum günümde|1
+on|Sunday morning|pazar sabahı|2
+on|the first of May|bir mayısta|2
+on|New Year's Day|yılbaşı gününde|2
+in|the morning|sabahleyin|1
+in|the afternoon|öğleden sonra|1
+in|the evening|akşamleyin|1
+in|summer|yazın|1
+in|winter|kışın|1
+in|spring|ilkbaharda|1
+in|autumn|sonbaharda|1
+in|January|ocakta|1
+in|March|martta|1
+in|July|temmuzda|1
+in|December|aralıkta|1
+in|2026|2026'da|2
+# Hareket edatları: edat|türkçe|emoji|örnek cümle|cümlenin türkçesi
+## movement|Hareket Edatları|➡️
+into|içine|📥|The cat jumps into the box.|Kedi kutunun içine atlar.
+out of|dışına|📤|The dog runs out of the house.|Köpek evden dışarı koşar.
+up|yukarı|⬆️|The monkey climbs up the tree.|Maymun ağaca tırmanır.
+down|aşağı|⬇️|The boy runs down the hill.|Çocuk tepeden aşağı koşar.
+over|üzerinden|🌉|The horse jumps over the fence.|At çitin üzerinden atlar.
+under|altından|🌉|The boat goes under the bridge.|Tekne köprünün altından geçer.
+through|içinden|🚇|The train goes through the tunnel.|Tren tünelin içinden geçer.
+across|karşıya|🦓|We walk across the road.|Yolun karşısına yürürüz.
+around|etrafında|🔄|The children run around the tree.|Çocuklar ağacın etrafında koşar.
+along|boyunca|🛤️|The dog walks along the river.|Köpek nehir boyunca yürür.
+towards|doğru|🎯|The ball rolls towards the goal.|Top kaleye doğru yuvarlanır.
+to|-e / -a|➡️|I go to school.|Okula giderim.
+from|-den / -dan|⬅️|She comes from Turkey.|O Türkiye'den gelir.

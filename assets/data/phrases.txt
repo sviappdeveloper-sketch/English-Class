@@ -1,0 +1,209 @@
+# Hazır cümle deposu. Biçim: ingilizce|türkçe|emoji
+## greetings|Selamlaşma ve Tanışma|👋|1
+Hello!|Merhaba!|👋
+Hi!|Selam!|🙋
+Good morning!|Günaydın!|🌅
+Good afternoon!|İyi öğleden sonralar!|🌤️
+Good evening!|İyi akşamlar!|🌆
+Good night!|İyi geceler!|🌙
+Goodbye!|Hoşça kal!|👋
+See you tomorrow!|Yarın görüşürüz!|📅
+See you later!|Sonra görüşürüz!|⏳
+How are you?|Nasılsın?|🙂
+I'm fine, thank you.|İyiyim, teşekkür ederim.|😊
+And you?|Ya sen?|🤔
+What's your name?|Adın ne?|❓
+My name is Ali.|Benim adım Ali.|🧒
+Nice to meet you!|Tanıştığıma memnun oldum!|🤝
+How old are you?|Kaç yaşındasın?|🎂
+I'm eight years old.|Sekiz yaşındayım.|8️⃣
+Where are you from?|Nerelisin?|🌍
+I'm from Turkey.|Türkiye'denim.|🇹🇷
+This is my friend.|Bu benim arkadaşım.|🧑‍🤝‍🧑
+## polite|Kibar İfadeler|🙏|1
+Please.|Lütfen.|🙏
+Thank you!|Teşekkür ederim!|💐
+Thank you very much!|Çok teşekkür ederim!|💐
+You're welcome.|Rica ederim.|😊
+Sorry!|Özür dilerim!|😔
+Excuse me.|Affedersiniz.|🙋
+That's OK.|Sorun değil.|👌
+Can I help you?|Yardım edebilir miyim?|🤝
+Yes, please.|Evet, lütfen.|✅
+No, thank you.|Hayır, teşekkürler.|❌
+Well done!|Aferin!|🌟
+Good job!|Harika iş!|👍
+Happy birthday!|İyi ki doğdun!|🎂
+Congratulations!|Tebrikler!|🎉
+Have a nice day!|İyi günler!|☀️
+## classroom|Sınıf Dili|🏫|1
+Open your book.|Kitabını aç.|📖
+Close your book.|Kitabını kapat.|📕
+Sit down, please.|Lütfen otur.|🪑
+Stand up, please.|Lütfen ayağa kalk.|🧍
+Listen to me.|Beni dinle.|👂
+Look at the board.|Tahtaya bak.|👀
+Be quiet, please.|Lütfen sessiz ol.|🤫
+Raise your hand.|Elini kaldır.|🙋
+Come here, please.|Lütfen buraya gel.|👉
+Take out your pencil.|Kalemini çıkar.|✏️
+Work in pairs.|Çiftler halinde çalışın.|👫
+Repeat after me.|Benden sonra tekrar et.|🔁
+Can I go to the toilet?|Tuvalete gidebilir miyim?|🚻
+Can you help me, please?|Bana yardım eder misin, lütfen?|🙋
+I don't understand.|Anlamıyorum.|😕
+Can you repeat, please?|Tekrar eder misin, lütfen?|🔁
+How do you spell it?|Nasıl hecelenir?|🔤
+What does it mean?|Bu ne demek?|❓
+I'm ready.|Hazırım.|✅
+I've finished.|Bitirdim.|🏁
+Let's start!|Hadi başlayalım!|🚀
+Let's play a game!|Hadi bir oyun oynayalım!|🎲
+It's my turn.|Sıra bende.|☝️
+It's your turn.|Sıra sende.|👉
+## me|Kendimi Anlatıyorum|🧒|1
+I am a student.|Ben bir öğrenciyim.|🎒
+I have got a brother.|Bir erkek kardeşim var.|👦
+I have got a sister.|Bir kız kardeşim var.|👧
+I live in Istanbul.|İstanbul'da yaşıyorum.|🏙️
+My favourite colour is blue.|En sevdiğim renk mavi.|🔵
+My favourite animal is the cat.|En sevdiğim hayvan kedi.|🐱
+My favourite food is pizza.|En sevdiğim yemek pizza.|🍕
+I like football.|Futbolu severim.|⚽
+I don't like spiders.|Örümcekleri sevmem.|🕷️
+I can swim.|Yüzebilirim.|🏊
+I can't fly.|Uçamam.|🙅
+I have got brown eyes.|Kahverengi gözlerim var.|👀
+I have got short hair.|Kısa saçlarım var.|💇
+My birthday is in May.|Doğum günüm mayısta.|🎂
+I go to school by bus.|Okula otobüsle giderim.|🚌
+## feelings_talk|Duygularımı Söylüyorum|😊|1
+I am happy.|Mutluyum.|😊
+I am sad.|Üzgünüm.|😢
+I am hungry.|Açım.|😋
+I am thirsty.|Susadım.|🥤
+I am tired.|Yorgunum.|😴
+I am cold.|Üşüyorum.|🥶
+I am hot.|Sıcakladım.|🥵
+I am scared.|Korkuyorum.|😨
+I am bored.|Sıkıldım.|🥱
+I am excited!|Heyecanlıyım!|🤩
+Are you OK?|İyi misin?|🤔
+I feel sick.|Kendimi hasta hissediyorum.|🤒
+I have a headache.|Başım ağrıyor.|🤕
+## weather_talk|Hava Nasıl?|🌦️|1
+What's the weather like?|Hava nasıl?|🌦️
+It's sunny.|Hava güneşli.|☀️
+It's rainy.|Hava yağmurlu.|🌧️
+It's cloudy.|Hava bulutlu.|☁️
+It's windy.|Hava rüzgarlı.|💨
+It's snowy.|Hava karlı.|🌨️
+It's hot today.|Bugün hava sıcak.|🥵
+It's cold today.|Bugün hava soğuk.|🥶
+It's raining.|Yağmur yağıyor.|🌧️
+It's snowing.|Kar yağıyor.|❄️
+Take your umbrella.|Şemsiyeni al.|☂️
+Put on your coat.|Montunu giy.|🧥
+## time_talk|Saat ve Günler|⏰|1
+What time is it?|Saat kaç?|⏰
+It's seven o'clock.|Saat yedi.|🕖
+It's half past three.|Saat üç buçuk.|🕞
+What day is it today?|Bugün günlerden ne?|📅
+Today is Monday.|Bugün pazartesi.|📅
+I get up at seven o'clock.|Saat yedide kalkarım.|⏰
+I go to bed at nine o'clock.|Saat dokuzda yatarım.|🛏️
+I have breakfast in the morning.|Sabah kahvaltı yaparım.|🍳
+We have English on Tuesday.|Salı günü İngilizce dersimiz var.|📚
+My birthday is on Friday.|Doğum günüm cuma günü.|🎂
+## shopping|Alışveriş|🛒|2
+How much is it?|Bu ne kadar?|💰
+It's five lira.|Beş lira.|💵
+I want an apple, please.|Bir elma istiyorum, lütfen.|🍎
+Can I have some water, please?|Biraz su alabilir miyim, lütfen?|💧
+Here you are.|Buyurun.|🤲
+Do you have bananas?|Muzunuz var mı?|🍌
+I'd like a sandwich.|Bir sandviç istiyorum.|🥪
+## directions|Yol Tarifi|🧭|2
+Where is the park?|Park nerede?|🏞️
+Go straight on.|Düz git.|⬆️
+Turn left.|Sola dön.|⬅️
+Turn right.|Sağa dön.|➡️
+It's next to the bank.|Bankanın yanında.|🏦
+It's opposite the school.|Okulun karşısında.|🏫
+It's behind the hospital.|Hastanenin arkasında.|🏥
+It's between the shop and the café.|Dükkan ile kafenin arasında.|☕
+## questions|Soru Sorma|❓|1
+What is this?|Bu ne?|❓
+It's a pencil.|Bu bir kalem.|✏️
+What are these?|Bunlar ne?|❓
+They are books.|Onlar kitap.|📚
+Who is she?|O kim?|👩
+She is my mother.|O benim annem.|👩
+Where is my bag?|Çantam nerede?|🎒
+It's under the table.|Masanın altında.|⬇️
+When is your birthday?|Doğum günün ne zaman?|🎂
+How many cats are there?|Kaç tane kedi var?|🐱
+There are three cats.|Üç kedi var.|3️⃣
+What colour is it?|O ne renk?|🎨
+It's red.|Kırmızı.|🔴
+Can you swim?|Yüzebilir misin?|🏊
+Yes, I can.|Evet, yüzebilirim.|✅
+No, I can't.|Hayır, yüzemem.|❌
+Do you like apples?|Elma sever misin?|🍎
+Yes, I do.|Evet, severim.|👍
+No, I don't.|Hayır, sevmem.|👎
+Have you got a pet?|Evcil hayvanın var mı?|🐶
+Yes, I have.|Evet, var.|✅
+No, I haven't.|Hayır, yok.|❌
+Is it big?|Büyük mü?|🐘
+Yes, it is.|Evet, büyük.|✅
+No, it isn't.|Hayır, değil.|❌
+## routines|Günlük İşler|🗓️|1
+I wake up early.|Erken uyanırım.|⏰
+I wash my face.|Yüzümü yıkarım.|🧼
+I brush my teeth.|Dişlerimi fırçalarım.|🪥
+I get dressed.|Giyinirim.|👕
+I have breakfast.|Kahvaltı yaparım.|🍳
+I go to school.|Okula giderim.|🏫
+I have lunch at school.|Okulda öğle yemeği yerim.|🍱
+I come home at four.|Saat dörtte eve gelirim.|🏠
+I do my homework.|Ödevimi yaparım.|📝
+I play with my friends.|Arkadaşlarımla oynarım.|🧒
+I watch TV.|Televizyon izlerim.|📺
+I have dinner with my family.|Ailemle akşam yemeği yerim.|🍽️
+I take a shower.|Duş alırım.|🚿
+I read a book.|Kitap okurum.|📖
+I go to bed.|Yatağa giderim.|🛏️
+## family_talk|Ailem|👨‍👩‍👧|1
+This is my mother.|Bu benim annem.|👩
+This is my father.|Bu benim babam.|👨
+This is my grandmother.|Bu benim büyükannem.|👵
+This is my grandfather.|Bu benim büyükbabam.|👴
+I have got two brothers.|İki erkek kardeşim var.|👦
+My sister is ten years old.|Kız kardeşim on yaşında.|👧
+My father is a doctor.|Babam bir doktor.|👨‍⚕️
+My mother is a teacher.|Annem bir öğretmen.|👩‍🏫
+I love my family.|Ailemi seviyorum.|❤️
+## food_talk|Yemek Zamanı|🍽️|1
+I'm hungry.|Acıktım.|😋
+Lunch is ready!|Öğle yemeği hazır!|🍱
+It's delicious!|Çok lezzetli!|😋
+Can I have more, please?|Biraz daha alabilir miyim, lütfen?|🍽️
+I don't like carrots.|Havuç sevmem.|🥕
+I like chocolate.|Çikolata severim.|🍫
+Would you like some cake?|Biraz pasta ister misin?|🍰
+Yes, please!|Evet, lütfen!|✅
+I'm full.|Doydum.|😌
+## animals_talk|Hayvanlar Hakkında|🐾|1
+A fish can swim.|Balık yüzebilir.|🐟
+A bird can fly.|Kuş uçabilir.|🐦
+A cat can climb.|Kedi tırmanabilir.|🐱
+A fish can't walk.|Balık yürüyemez.|🐟
+An elephant is big.|Fil büyüktür.|🐘
+A mouse is small.|Fare küçüktür.|🐭
+A giraffe has got a long neck.|Zürafanın uzun bir boynu var.|🦒
+A rabbit has got long ears.|Tavşanın uzun kulakları var.|🐰
+Cows give milk.|İnekler süt verir.|🐄
+Monkeys like bananas.|Maymunlar muz sever.|🐒
+Lions live in Africa.|Aslanlar Afrika'da yaşar.|🦁
+Penguins live in cold places.|Penguenler soğuk yerlerde yaşar.|🐧

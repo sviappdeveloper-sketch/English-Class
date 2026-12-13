@@ -1,0 +1,104 @@
+# Fiil deposu. Biçim: fiil|3.tekil|-ing|geçmiş|türkçe|emoji|etiketler|nesneler (virgülle)
+# Etiketler: a=şu an yapılan hareket, r=günlük alışkanlık, c=yetenek (can), m=hareket, k=sınıf komutu, 2/3=seviye
+eat|eats|eating|ate|yemek|🍽️|a,r|an apple,a banana,a sandwich,pizza,cake,soup,an ice cream,a carrot,rice,an orange
+drink|drinks|drinking|drank|içmek|🥤|a,r|milk,water,juice,tea,lemonade,hot chocolate
+sleep|sleeps|sleeping|slept|uyumak|😴|a,r|
+run|runs|running|ran|koşmak|🏃|a,c,m|
+walk|walks|walking|walked|yürümek|🚶|a,c,m|to school,in the park,to the shop
+jump|jumps|jumping|jumped|zıplamak|🦘|a,c,m|
+swim|swims|swimming|swam|yüzmek|🏊|a,c,m|in the sea,in the pool
+fly|flies|flying|flew|uçmak|🕊️|a,c,m|
+climb|climbs|climbing|climbed|tırmanmak|🧗|a,c,m|a tree,the stairs
+dance|dances|dancing|danced|dans etmek|💃|a,c|
+sing|sings|singing|sang|şarkı söylemek|🎤|a,c|a song
+play|plays|playing|played|oynamak|⚽|a,r,c|football,basketball,tennis,chess,games,with a ball,with my friends
+read|reads|reading|read|okumak|📖|a,r,c|a book,a story,a comic,a letter
+write|writes|writing|wrote|yazmak|✍️|a,r,c|a letter,a story,my name,an email
+draw|draws|drawing|drew|çizmek|🖍️|a,c|a picture,a cat,a house,a tree
+paint|paints|painting|painted|boyamak|🎨|a,c|a picture,the wall
+cook|cooks|cooking|cooked|yemek pişirmek|🧑‍🍳|a,r,c|dinner,soup,pasta,eggs
+watch|watches|watching|watched|izlemek|📺|a,r|TV,a film,cartoons
+listen|listens|listening|listened|dinlemek|🎧|a,r|to music,to the teacher,to a song
+cry|cries|crying|cried|ağlamak|😢|a|
+laugh|laughs|laughing|laughed|gülmek|😂|a|
+smile|smiles|smiling|smiled|gülümsemek|😊|a|
+talk|talks|talking|talked|konuşmak|🗣️|a,c|on the phone,to my friend
+speak|speaks|speaking|spoke|konuşmak (dil)|🗣️|c|English,Turkish,French
+ride|rides|riding|rode|binmek|🚲|a,c|a bike,a horse,a scooter
+drive|drives|driving|drove|araba sürmek|🚗|a,c|a car,a bus,a truck
+ski|skis|skiing|skied|kayak yapmak|⛷️|a,c|
+skate|skates|skating|skated|paten kaymak|⛸️|a,c|
+wash|washes|washing|washed|yıkamak|🧼|a,r|my hands,my face,the dishes,the car
+brush|brushes|brushing|brushed|fırçalamak|🪥|a,r|my teeth,my hair
+wake up|wakes up|waking up|woke up|uyanmak|⏰|r|
+get up|gets up|getting up|got up|kalkmak|🛏️|r|
+go|goes|going|went|gitmek|➡️|r,m|to school,to bed,home,to the park,shopping
+come|comes|coming|came|gelmek|⬅️|m|home,to school,here
+do|does|doing|did|yapmak|✅|r|my homework,sport,yoga
+make|makes|making|made|yapmak|🛠️|a|a cake,a sandwich,a kite,a snowman
+help|helps|helping|helped|yardım etmek|🤝|a,r|my mum,my dad,my friend
+clean|cleans|cleaning|cleaned|temizlemek|🧹|a,r|my room,the table,the window
+open|opens|opening|opened|açmak|📖|a,k|the door,the window,the box,your book
+close|closes|closing|closed|kapatmak|📕|a,k|the door,the window,your book
+sit|sits|sitting|sat|oturmak|🪑|a,k|down,on a chair
+stand|stands|standing|stood|ayakta durmak|🧍|a,k|up
+look|looks|looking|looked|bakmak|👀|a,k|at the board,at the picture
+take|takes|taking|took|almak|✋|a|a photo,a pencil
+give|gives|giving|gave|vermek|🎁|a|a present,a flower
+buy|buys|buying|bought|satın almak|🛒|a|bread,a toy,a ball,apples
+sell|sells|selling|sold|satmak|🏷️|a|fruit,flowers
+carry|carries|carrying|carried|taşımak|📦|a|a bag,a box
+catch|catches|catching|caught|yakalamak|🧤|a,c|the ball,a fish
+throw|throws|throwing|threw|atmak|🤾|a,c|the ball
+kick|kicks|kicking|kicked|tekmelemek|⚽|a,c|the ball
+hit|hits|hitting|hit|vurmak|🏏|a|the ball
+build|builds|building|built|inşa etmek|🏗️|a|a sandcastle,a house,a tower
+fix|fixes|fixing|fixed|tamir etmek|🔧|a,c|the bike,the car
+grow|grows|growing|grew|büyümek / yetiştirmek|🌱|a|flowers,tomatoes
+plant|plants|planting|planted|dikmek|🌷|a|a tree,flowers
+feed|feeds|feeding|fed|beslemek|🥣|a,r|the cat,the dog,the birds
+wear|wears|wearing|wore|giymek|👕|a,r|a hat,a coat,a dress,glasses,a T-shirt
+put on|puts on|putting on|put on|giymek (üstüne)|🧥|a,k|your coat,your shoes
+take off|takes off|taking off|took off|çıkarmak|👟|a,k|your shoes,your hat
+learn|learns|learning|learned|öğrenmek|🧠|a,r|English,maths,a new song
+study|studies|studying|studied|ders çalışmak|📚|a,r|English,maths
+teach|teaches|teaching|taught|öğretmek|👩‍🏫|a,r|English,music
+count|counts|counting|counted|saymak|🔢|a,c,k|to ten,the apples
+spell|spells|spelling|spelt|hecelemek|🔤|c,k|your name,the word
+say|says|saying|said|söylemek|💬|a,k|hello,goodbye,thank you
+tell|tells|telling|told|anlatmak|🗨️|a|a story,a joke
+ask|asks|asking|asked|sormak|🙋|a,k|a question
+answer|answers|answering|answered|cevaplamak|🙋‍♂️|a,k|the question
+think|thinks|thinking|thought|düşünmek|🤔|a|
+know|knows|knowing|knew|bilmek|💡|2|
+like|likes|liking|liked|sevmek / hoşlanmak|👍|r|
+love|loves|loving|loved|çok sevmek|❤️|r|
+want|wants|wanting|wanted|istemek|🙏|r|
+need|needs|needing|needed|ihtiyaç duymak|🆘|2|
+have|has|having|had|sahip olmak / yemek|🤲|r|breakfast,lunch,dinner,a shower,a bath
+take a shower|takes a shower|taking a shower|took a shower|duş almak|🚿|a,r|
+visit|visits|visiting|visited|ziyaret etmek|🏡|a|my grandma,the museum
+travel|travels|travelling|travelled|seyahat etmek|✈️|a|by plane,by train
+work|works|working|worked|çalışmak|💼|a,r|in a hospital,in an office,at a school
+shout|shouts|shouting|shouted|bağırmak|📢|a|
+whisper|whispers|whispering|whispered|fısıldamak|🤫|a|
+hug|hugs|hugging|hugged|sarılmak|🤗|a|my mum,my teddy
+kiss|kisses|kissing|kissed|öpmek|😘|a|my baby brother
+wave|waves|waving|waved|el sallamak|👋|a|goodbye
+clap|claps|clapping|clapped|alkışlamak|👏|a,k|your hands
+point|points|pointing|pointed|işaret etmek|👉|a,k|to the door,to the board
+touch|touches|touching|touched|dokunmak|☝️|a,k|your nose,your head,your toes
+find|finds|finding|found|bulmak|🔍|a|my keys,a coin,the ball
+lose|loses|losing|lost|kaybetmek|❓|2|my pen
+win|wins|winning|won|kazanmak|🏆|a,c|the game,the race
+fall|falls|falling|fell|düşmek|🍂|a|
+hide|hides|hiding|hid|saklanmak|🙈|a,c|under the bed,behind the tree
+push|pushes|pushing|pushed|itmek|🫸|a|the door,the cart
+pull|pulls|pulling|pulled|çekmek|🫷|a|the rope,the door
+bake|bakes|baking|baked|fırında pişirmek|🎂|a|a cake,cookies,bread
+cut|cuts|cutting|cut|kesmek|✂️|a|the paper,the cake
+send|sends|sending|sent|göndermek|📨|a|a letter,a message
+call|calls|calling|called|aramak|📞|a|my friend,my grandma
+use|uses|using|used|kullanmak|🖱️|a|a computer,a pencil
+fish|fishes|fishing|fished|balık tutmak|🎣|a,c|
+camp|camps|camping|camped|kamp yapmak|⛺|a|

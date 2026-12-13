@@ -1,0 +1,297 @@
+## vegetables|Sebzeler|🥕|1
+carrot|havuç|🥕
+potato|patates|🥔|potatoes
+tomato|domates|🍅|tomatoes
+onion|soğan|🧅
+garlic|sarımsak|🧄||u
+cucumber|salatalık|🥒
+pepper|biber|🫑
+corn|mısır|🌽||u
+peas|bezelye|🫛||pl
+bean|fasulye|🫘
+broccoli|brokoli|🥦||u
+cabbage|lahana|🥬
+lettuce|marul|🥬||u
+mushroom|mantar|🍄
+pumpkin|balkabağı|🎃
+aubergine|patlıcan|🍆
+spinach|ıspanak|🥬||u
+radish|turp|🌶️|radishes|2
+celery|kereviz|🥬||u,2
+leek|pırasa|🥬||2
+courgette|kabak|🥒||2
+sweet potato|tatlı patates|🍠|sweet potatoes|2
+vegetable|sebze|🥗
+## food|Yiyecekler|🍕|1
+bread|ekmek|🍞||u
+cheese|peynir|🧀||u
+butter|tereyağı|🧈||u
+honey|bal|🍯||u
+jam|reçel|🫙||u
+rice|pirinç|🍚||u
+pasta|makarna|🍝||u
+soup|çorba|🥣||u
+salad|salata|🥗
+pizza|pizza|🍕
+sandwich|sandviç|🥪|sandwiches
+hamburger|hamburger|🍔
+chips|patates kızartması|🍟||pl
+meat|et|🥩||u
+fish~food|balık eti|🐟||u
+chicken~food|tavuk eti|🍗||u
+sausage|sosis|🌭
+egg~food|yumurta|🍳
+cake|pasta|🎂
+biscuit|bisküvi|🍪
+cookie|kurabiye|🍪
+chocolate|çikolata|🍫||u
+sweet|şeker|🍬
+candy|şeker|🍭|candies
+ice cream|dondurma|🍦||u
+popcorn|patlamış mısır|🍿||u
+pancake|krep|🥞
+doughnut|donut|🍩
+sugar|toz şeker|🧂||u
+salt|tuz|🧂||u
+nut|fındık|🥜
+peanut|yer fıstığı|🥜
+yoghurt|yoğurt|🥛||u
+cereal|mısır gevreği|🥣||u
+toast|kızarmış ekmek|🍞||u
+pie|turta|🥧
+noodles|erişte|🍜||pl
+olive oil|zeytinyağı|🫒||u,2
+pretzel|simit|🥨
+croissant|kruvasan|🥐
+taco|tako|🌮||2
+burrito|dürüm|🌯||2
+dumpling|mantı|🥟||2
+kebab|kebap|🍢||2
+breakfast|kahvaltı|🍳
+lunch|öğle yemeği|🍱
+dinner|akşam yemeği|🍽️
+snack|atıştırmalık|🍪
+food|yemek|🍲||u
+meal|öğün|🍽️
+## drinks|İçecekler|🥤|1
+water|su|💧||u
+milk|süt|🥛||u
+juice|meyve suyu|🧃||u
+orange juice|portakal suyu|🧃||u
+lemonade|limonata|🍋||u
+tea|çay|🍵||u
+coffee|kahve|☕||u
+hot chocolate|sıcak çikolata|☕||u
+cola|kola|🥤||u
+smoothie|smoothie|🥤||2
+soda|gazoz|🥤||u
+milkshake|milkshake|🥤||2
+bottle|şişe|🍼
+glass|bardak|🥛|glasses
+cup|fincan|☕
+mug|kupa|☕
+straw|pipet|🥤||2
+## clothes|Kıyafetler|👕|1
+shirt|gömlek|👔
+t-shirt|tişört|👕
+dress|elbise|👗|dresses
+skirt|etek|👗
+trousers|pantolon|👖||pl
+jeans|kot pantolon|👖||pl
+shorts|şort|🩳||pl
+jacket|ceket|🧥
+coat|mont|🧥
+sweater|kazak|🧶
+jumper|kazak|🧶
+hat|şapka|👒
+cap|kep|🧢
+scarf|atkı|🧣|scarves
+gloves|eldiven|🧤||pl
+socks|çorap|🧦||pl
+shoes|ayakkabı|👞||pl
+boots|bot|🥾||pl
+trainers|spor ayakkabı|👟||pl
+sandals|sandalet|🩴||pl
+slippers|terlik|🩴||pl
+pyjamas|pijama|👚||pl
+swimsuit|mayo|🩱
+belt|kemer|👖
+tie|kravat|👔
+uniform|okul forması|👕||a
+glasses~eye|gözlük|👓||pl
+sunglasses|güneş gözlüğü|🕶️||pl
+umbrella|şemsiye|☂️
+bag|çanta|👜
+backpack|sırt çantası|🎒
+watch|kol saati|⌚|watches
+ring|yüzük|💍
+necklace|kolye|📿
+earring|küpe|💎||2
+crown|taç|👑
+button|düğme|🔘
+pocket|cep|👖||2
+raincoat|yağmurluk|🧥||2
+helmet|kask|⛑️
+## house|Ev ve Odalar|🏠|1
+house|ev|🏠
+home|yuva|🏡
+flat|daire|🏢
+room|oda|🚪
+bedroom|yatak odası|🛏️
+bathroom|banyo|🛁
+kitchen|mutfak|🍳
+living room|oturma odası|🛋️
+dining room|yemek odası|🍽️||2
+garden|bahçe|🌷
+garage|garaj|🚗
+balcony|balkon|🏙️|balconies
+roof|çatı|🏠
+wall|duvar|🧱
+floor|zemin|🟫
+door|kapı|🚪
+window|pencere|🪟
+stairs|merdiven|🪜||pl
+ceiling|tavan|⬆️||2
+chimney|baca|🏭||2
+fence|çit|🚧
+gate|bahçe kapısı|🚪
+toilet|tuvalet|🚽
+hall|koridor|🚪||2
+attic|tavan arası|🏠||2
+## furniture|Eşyalar|🛋️|1
+bed|yatak|🛏️
+table|masa|🪑
+chair|sandalye|🪑
+sofa|kanepe|🛋️
+armchair|koltuk|🛋️
+desk|çalışma masası|🖥️
+lamp|lamba|🪔
+cupboard|dolap|🗄️
+wardrobe|gardırop|🚪
+shelf|raf|📚|shelves
+bookcase|kitaplık|📚
+mirror|ayna|🪞
+clock|saat|🕰️
+picture|resim|🖼️
+carpet|halı|🟥
+curtain|perde|🪟
+pillow|yastık|🛏️
+blanket|battaniye|🛏️
+television|televizyon|📺
+TV|televizyon|📺
+radio|radyo|📻
+computer|bilgisayar|💻
+phone|telefon|📱
+fridge|buzdolabı|🧊
+cooker|ocak|🔥
+oven|fırın|♨️
+sink|lavabo|🚰
+bath|küvet|🛁
+shower|duş|🚿
+towel|havlu|🧻
+box|kutu|📦|boxes
+basket|sepet|🧺
+bin|çöp kutusu|🗑️
+key|anahtar|🔑
+candle|mum|🕯️
+vase|vazo|🏺
+plant|saksı bitkisi|🪴
+light~lamp|ışık|💡
+fan|vantilatör|🪭
+washing machine|çamaşır makinesi|🧺||2
+## kitchen|Mutfak Eşyaları|🍴|1
+plate|tabak|🍽️
+bowl|kase|🥣
+spoon|kaşık|🥄
+fork|çatal|🍴
+knife|bıçak|🔪|knives
+pan|tava|🍳
+pot|tencere|🍲
+kettle|su ısıtıcısı|🫖
+teapot|demlik|🫖
+jar|kavanoz|🫙
+napkin|peçete|🧻
+tray|tepsi|🍽️||2
+microwave|mikrodalga|📦||2
+toaster|tost makinesi|🍞||2
+## school|Okul|🏫|1
+school|okul|🏫
+classroom|sınıf|🏫
+teacher|öğretmen|🧑‍🏫
+student|öğrenci|🧑‍🎓
+pupil|öğrenci|🧒
+book|kitap|📕
+notebook|defter|📓
+pen|tükenmez kalem|🖊️
+pencil|kurşun kalem|✏️
+crayon|pastel boya|🖍️
+rubber|silgi|🧽
+eraser|silgi|🧽
+ruler|cetvel|📏
+scissors|makas|✂️||pl
+glue|yapıştırıcı|🧴||u
+paper|kağıt|📄||u
+board|tahta|🧑‍🏫
+pencil case|kalem kutusu|✏️
+schoolbag|okul çantası|🎒
+paint|boya|🎨||u
+brush|fırça|🖌️|brushes
+map|harita|🗺️
+globe|küre|🌍
+calculator|hesap makinesi|🧮
+computer lab|bilgisayar sınıfı|💻||2
+library|kütüphane|📚|libraries
+lesson|ders|📖
+homework|ödev|📝||u
+test|sınav|📝
+question|soru|❓
+answer|cevap|✅
+word|kelime|🔤
+letter|harf|🔤
+number|sayı|🔢
+page|sayfa|📄
+story|hikaye|📖|stories
+alphabet|alfabe|🔤
+English|İngilizce|🇬🇧||p
+maths|matematik|➗||p
+music lesson|müzik dersi|🎵
+art|resim dersi|🎨||p
+science|fen bilgisi|🔬||p
+history|tarih|🏛️||p,2
+geography|coğrafya|🌍||p,2
+PE|beden eğitimi|🤸||p
+break|teneffüs|🔔
+bell|zil|🔔
+playground|oyun bahçesi|🛝
+headteacher|okul müdürü|🧑‍💼||2
+sticker|çıkartma|⭐
+## toys|Oyuncaklar|🧸|1
+toy|oyuncak|🧸
+ball|top|⚽
+doll|oyuncak bebek|🪆
+teddy bear|oyuncak ayı|🧸
+kite|uçurtma|🪁
+balloon|balon|🎈
+robot|robot|🤖
+puzzle|yapboz|🧩
+game|oyun|🎲
+blocks|oyuncak bloklar|🧱||pl
+car~toy|oyuncak araba|🚗
+train~toy|oyuncak tren|🚂
+yo-yo|yoyo|🪀
+marble|bilye|🔮
+skipping rope|atlama ipi|🪢
+skateboard|kaykay|🛹
+scooter|scooter|🛴
+bike|bisiklet|🚲
+bicycle|bisiklet|🚲
+swing|salıncak|🛝
+slide|kaydırak|🛝
+sandbox|kum havuzu|🏖️||2
+drum~toy|oyuncak davul|🥁
+crayons|boya kalemleri|🖍️||pl
+video game|video oyunu|🎮
+board game|kutu oyunu|🎲
+cards|oyun kartları|🃏||pl
+dice|zar|🎲|dice
+bubble|baloncuk|🫧

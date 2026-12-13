@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function classDoc(c) { return get(/databases/$(db)/documents/classes/$(c)).data; }
+    function isTeacher(c) { return signedIn() && classDoc(c).teacherUid == request.auth.uid; }
+
+    match /classes/{c} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && c.size() == 10 && request.resource.data.teacherUid == request.auth.uid;
+      allow update: if isTeacher(c)
+        || (signedIn() && request.resource.data.teacherUid == request.auth.uid
+            && request.resource.data.claimKey is string
+            && exists(/databases/$(db)/documents/classes/$(c)/claims/$(request.resource.data.claimKey)));
+      allow delete: if isTeacher(c);
+
+      match /claims/{k} {
+        allow read: if false;
+        allow create, delete: if isTeacher(c);
+      }
+      match /students/{s} {
+        allow get: if signedIn();
+        allow list, create, delete: if isTeacher(c);
+        // Öğrenci, ancak öğretmen onayladıktan sonra (deviceUid kendisi ve joined true) kendi kaydını günceller.
+        // Kendini sınıfa alamaz; sadece çıkış (joined=false) yapabilir.
+        allow update: if isTeacher(c)
+          || (signedIn()
+              && resource.data.get('deviceUid', null) == request.auth.uid
+              && resource.data.get('joined', false) == true
+              && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['progress', 'stars', 'lastSeen', 'joined', 'avatar', 'streak'])
+              && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['joined']) || request.resource.data.joined == false));
+      }
+      match /homework/{h} {
+        allow read: if signedIn();
+        allow write: if isTeacher(c);
+      }
+      match /results/{r} {
+        allow create: if isTeacher(c) || (signedIn() && request.resource.data.uid == request.auth.uid);
+        allow read, update, delete: if isTeacher(c);
+      }
+      match /requests/{r} {
+        allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+        allow get: if signedIn();
+        allow list, update, delete: if isTeacher(c);
+      }
+      match /board/{u} {
+        allow read: if signedIn();
+        allow create, update: if signedIn() && request.auth.uid == u;
+        allow delete: if isTeacher(c) || (signedIn() && request.auth.uid == u);
+      }
+    }
+  }
+}

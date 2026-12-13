@@ -1,0 +1,239 @@
+# Kelime deposu. Biçim: ingilizce|türkçe|emoji|çoğul|bayraklar
+# Bayraklar: u=sayılamaz, pl=hep çoğul, p=özel isim (artikelsiz), an/a=artikel, 2/3=seviye
+## pets|Evcil Hayvanlar|🐶|1
+cat|kedi|🐱
+dog|köpek|🐶
+puppy|yavru köpek|🐶|puppies
+kitten|yavru kedi|🐈
+fish|balık|🐟|fish
+bird|kuş|🐦
+rabbit|tavşan|🐰
+hamster|hamster|🐹
+mouse|fare|🐭|mice
+parrot|papağan|🦜
+turtle|kaplumbağa|🐢
+goldfish|japon balığı|🐠|goldfish
+guinea pig|kobay|🐹||2
+## farm|Çiftlik Hayvanları|🐄|1
+cow|inek|🐄
+horse|at|🐴
+pig|domuz|🐷
+sheep|koyun|🐑|sheep
+goat|keçi|🐐
+chicken|tavuk|🐔
+hen|tavuk|🐔
+rooster|horoz|🐓
+chick|civciv|🐤
+duck|ördek|🦆
+goose|kaz|🪿|geese
+donkey|eşek|🫏
+lamb|kuzu|🐑
+calf|buzağı|🐮|calves|2
+turkey|hindi|🦃
+ox|öküz|🐂|oxen|2
+bull|boğa|🐂
+farmer|çiftçi|🧑‍🌾
+barn|ahır|🛖
+## wild|Vahşi Hayvanlar|🦁|1
+lion|aslan|🦁
+tiger|kaplan|🐯
+elephant|fil|🐘
+monkey|maymun|🐒
+giraffe|zürafa|🦒
+zebra|zebra|🦓
+bear|ayı|🐻
+polar bear|kutup ayısı|🐻‍❄️
+panda|panda|🐼
+koala|koala|🐨
+kangaroo|kanguru|🦘
+fox|tilki|🦊
+wolf|kurt|🐺|wolves
+deer|geyik|🦌|deer
+camel|deve|🐫
+hippo|su aygırı|🦛
+rhino|gergedan|🦏
+crocodile|timsah|🐊
+snake|yılan|🐍
+frog|kurbağa|🐸
+lizard|kertenkele|🦎
+squirrel|sincap|🐿️
+hedgehog|kirpi|🦔
+bat|yarasa|🦇
+gorilla|goril|🦍
+leopard|leopar|🐆
+cheetah|çita|🐆||2
+owl|baykuş|🦉
+eagle|kartal|🦅
+penguin|penguen|🐧
+raccoon|rakun|🦝
+skunk|kokarca|🦨||2
+sloth|tembel hayvan|🦥||2
+otter|su samuru|🦦||2
+beaver|kunduz|🦫||2
+badger|porsuk|🦡||2
+bison|bizon|🦬||2
+moose|Kanada geyiği|🫎|moose|2
+mammoth|mamut|🦣||2
+orangutan|orangutan|🦧||2
+llama|lama|🦙
+hare|yaban tavşanı|🐇||2
+## sea|Deniz Canlıları|🐳|1
+whale|balina|🐳
+dolphin|yunus|🐬
+shark|köpek balığı|🦈
+octopus|ahtapot|🐙|octopuses
+crab|yengeç|🦀
+lobster|ıstakoz|🦞
+shrimp|karides|🦐
+jellyfish|denizanası|🪼|jellyfish
+seal|fok|🦭
+starfish|deniz yıldızı||starfish
+shell|deniz kabuğu|🐚
+coral|mercan|🪸
+squid|kalamar|🦑
+seahorse|deniz atı|||2
+## birds|Kuşlar|🐦|1
+pigeon|güvercin|🐦
+crow|karga|🐦‍⬛
+peacock|tavus kuşu|🦚
+flamingo|flamingo|🦩
+swan|kuğu|🦢
+dove|kumru|🕊️||2
+sparrow|serçe|🐦||2
+seagull|martı|🐦||2
+stork|leylek|🐦||2
+nest|yuva|🪺
+egg|yumurta|🥚
+feather|tüy|🪶
+wing|kanat|🪽
+## insects|Böcekler|🐞|1
+bee|arı|🐝
+butterfly|kelebek|🦋|butterflies
+ant|karınca|🐜
+ladybird|uğur böceği|🐞
+spider|örümcek|🕷️
+fly|sinek|🪰|flies
+mosquito|sivrisinek|🦟|mosquitoes
+worm|solucan|🪱
+snail|salyangoz|🐌
+beetle|böcek|🪲
+cricket|cırcır böceği|🦗
+caterpillar|tırtıl|🐛
+cockroach|hamam böceği|🪳||2
+scorpion|akrep|🦂||2
+dragonfly|yusufçuk|🪰|dragonflies|2
+## colors|Renkler|🎨|1
+red|kırmızı|🔴
+blue|mavi|🔵
+yellow|sarı|🟡
+green|yeşil|🟢
+orange|turuncu|🟠
+purple|mor|🟣
+pink|pembe|🩷
+brown|kahverengi|🟤
+black|siyah|⚫
+white|beyaz|⚪
+grey|gri|🩶
+gold|altın rengi|🥇
+silver|gümüş rengi|🥈
+light blue|açık mavi|🩵
+dark|koyu|🌑
+light~color|açık|
+colorful|rengarenk|🌈
+## body|Vücudumuz|🧍|1
+head|baş|🗣️
+face|yüz|🙂
+hair|saç|💇||u
+eye|göz|👁️
+ear|kulak|👂
+nose|burun|👃
+mouth|ağız|👄
+tooth|diş|🦷|teeth
+tongue|dil|👅
+lip|dudak|👄
+cheek|yanak|😊
+chin|çene|🧔
+neck|boyun|🧣
+shoulder|omuz|🤷
+arm|kol|💪
+elbow|dirsek|💪||2
+hand|el|✋
+finger|parmak|☝️
+thumb|başparmak|👍
+nail|tırnak|💅
+leg|bacak|🦵
+knee|diz|🦵
+foot|ayak|🦶|feet
+toe|ayak parmağı|🦶
+back|sırt|🧍
+tummy|karın|🤰|tummies
+heart|kalp|❤️
+brain|beyin|🧠
+bone|kemik|🦴
+skin|cilt|✋
+eyebrow|kaş|🤨
+eyelash|kirpik|👁️|eyelashes|2
+beard|sakal|🧔
+moustache|bıyık|👨||2
+body|vücut|🧍|bodies
+## family|Ailem|👨‍👩‍👧|1
+mother|anne|👩
+mum|anne|👩
+father|baba|👨
+dad|baba|👨
+parents|anne baba|👪||pl
+sister|kız kardeş|👧
+brother|erkek kardeş|👦
+baby|bebek|👶|babies
+grandmother|büyükanne|👵
+grandma|nine|👵
+grandfather|büyükbaba|👴
+grandpa|dede|👴
+aunt|teyze|👩
+uncle|amca|👨
+cousin|kuzen|🧒
+son|oğul|👦
+daughter|kız evlat|👧
+family|aile|👨‍👩‍👧|families
+twin|ikiz|👯
+husband|koca|🤵||2
+wife|eş|👰|wives|2
+friend|arkadaş|🧑‍🤝‍🧑
+neighbour|komşu|🏘️
+boy|erkek çocuk|👦
+girl|kız çocuk|👧
+child|çocuk|🧒|children
+kid|çocuk|🧒
+man|adam|👨|men
+woman|kadın|👩|women
+people|insanlar|👥||pl
+person|kişi|🧑
+teenager|genç|🧑||2
+## fruits|Meyveler|🍎|1
+apple|elma|🍎
+banana|muz|🍌
+orange~fruit|portakal|🍊
+pear|armut|🍐
+grape|üzüm|🍇
+strawberry|çilek|🍓|strawberries
+cherry|kiraz|🍒|cherries
+watermelon|karpuz|🍉
+melon|kavun|🍈
+lemon|limon|🍋
+lime|misket limonu|🍋‍🟩||2
+peach|şeftali|🍑|peaches
+pineapple|ananas|🍍
+mango|mango|🥭|mangoes
+kiwi|kivi|🥝
+coconut|hindistan cevizi|🥥
+apricot|kayısı|
+plum|erik|
+fig|incir|
+pomegranate|nar|||2
+blueberry|yaban mersini|🫐|blueberries
+raspberry|ahududu|🍓|raspberries|2
+tangerine|mandalina|🍊
+olive|zeytin|🫒
+avocado|avokado|🥑
+date~fruit|hurma|||2
+fruit|meyve|🍎||u
